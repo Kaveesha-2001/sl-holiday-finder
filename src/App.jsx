@@ -52,7 +52,9 @@ function App() {
               onChange={(e) => setYear(e.target.value)}
               className="bg-slate-800 border-2 border-slate-700 p-4 rounded-xl font-bold text-lg text-white w-32 outline-none focus:border-blue-500 transition-all cursor-pointer"
             >
-              {[2023, 2024, 2025, 2026].map(y => <option key={y} value={y}>{y}</option>)}
+              {Array.from({ length: 31 }, (_, i) => 2000 + i).map(y => (
+                <option key={y} value={y}>{y}</option>
+              ))}
             </select>
           </div>
 

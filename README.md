@@ -1,4 +1,4 @@
-# 🇱🇰 Sri Lanka Holiday Finder
+# Sri Lanka Holiday Finder
 A modern React application to quickly find public holidays in Sri Lanka.
 
 ## 🚀 Features
